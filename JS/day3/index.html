@@ -15,16 +15,37 @@
 
         <section class="controls">
             <div class="tabs" role="tablist">
-                <button id="tab=all" class="tab-btn active" type="button">전체보기</button>
+                <button id="tab-all" class="tab-btn active" type="button">전체보기</button>
                 <button id="tab-favorites" class="tab-btn" type="button">즐겨찾기</button>
             </div>
+
+            <input
+            id="search-input"
+            class="search-input"
+            type="search"
+            placeholder="검색어를 입력하세요..."
+            autocomplete="off"
+            />
         </section>
 
-
-
-
-
+        <section class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>관심</th>
+                        <th>코인명</th>
+                        <th>현재가</th>
+                        <th>24시간 변동률</th>
+                    </tr>
+                </thead>
+                <tbody id="coin-table-body">
+                    <!-- 코인 데이터가 여기에 동적으로 추가됩니다. -->
+                </tbody>
+            </table>
+        </section>
     </main>
+
+    <script src="script.js"></script>
     
 </body>
 </html>
